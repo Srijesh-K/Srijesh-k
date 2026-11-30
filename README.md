@@ -19,14 +19,14 @@
   <strong>Building things for the web - one commit at a time.</strong>
 </p>
 <!-- Hanging Animated ID Card -->
+<!-- Hanging Glossy ID Card -->
 <p align="center">
   <img
-    src="./assets/srijesh-id-card-swing.gif"
+    src="./assets/srijesh-id-card-glossy-3sec.gif"
     width="350"
-    alt="Srijesh K - Hanging animated Sphere Hive ID Card"
+    alt="Srijesh K - Sphere Hive ID Card"
   />
 </p>
-
 <p align="center">
   Python enthusiast • React builder • Lifelong learner
 </p>
